@@ -1,0 +1,6 @@
+venv/
+datasets/raw_videos/
+datasets/audio/
+
+*.mp4
+*.wav
